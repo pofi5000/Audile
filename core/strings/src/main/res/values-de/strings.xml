@@ -401,4 +401,15 @@
     <string name="notification_auto_recognition_action_turn_on">Einschalten</string>
     <string name="notification_auto_recognition_status_subtitle_on">Erkennt kontinuierlich Musik in deiner Umgebung</string>
     <string name="auto_recognition_battery_unrestricted_required">Für die automatische Erkennung muss der Akkuverbrauch dieser App auf Uneingeschränkt eingestellt sein</string>
+    <!-- Android Auto -->
+    <string name="car_recognize_item_title">Song erkennen</string>
+    <string name="car_recognize_item_subtitle">Hört über das Handy-Mikrofon mit</string>
+    <string name="car_recent_tracks">Zuletzt erkannt</string>
+    <string name="car_idle_title">Zum Erkennen Play drücken</string>
+    <string name="car_idle_subtitle">Der Song im Auto wird über das Mikrofon erkannt</string>
+    <string name="car_cancel">Abbrechen</string>
+    <string name="car_permission_title">Mikrofonzugriff erforderlich</string>
+    <string name="car_permission_message">Öffne Audile einmal am Handy und erlaube den Mikrofonzugriff</string>
+    <string name="car_start_failed_title">Erkennung konnte nicht starten</string>
+    <string name="car_start_failed_message">Android hat das Mikrofon im Hintergrund blockiert. Öffne Audile einmal am Handy und versuche es erneut</string>
 </resources>
